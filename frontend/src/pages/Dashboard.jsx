@@ -22,6 +22,18 @@ const upcomingClasses = [
 		capacity: "31/40 seats",
 		platform: "Zoom",
 	},
+	{
+		title: "Advanced Java Programming",
+		time: "Saturday, 5:30 PM",
+		capacity: "22/30 seats",
+		platform: "Google Meet",
+	},
+	{
+		title: "React Frontend Essentials",
+		time: "Sunday, 7:15 PM",
+		capacity: "18/28 seats",
+		platform: "Zoom",
+	},
 ];
 
 const functionMenu = [
