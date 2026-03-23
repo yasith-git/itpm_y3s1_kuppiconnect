@@ -252,6 +252,7 @@
 }
 
 .create-class-field-group input,
+.create-class-field-group textarea,
 .create-class-field-group select {
 	height: 44px;
 	padding: 0 12px;
@@ -262,6 +263,14 @@
 	background: #ffffff;
 	font-family: inherit;
 	transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.create-class-field-group textarea {
+	height: auto;
+	min-height: 110px;
+	padding: 10px 12px;
+	resize: vertical;
+	line-height: 1.5;
 }
 
 .create-class-time-range-selects {
@@ -323,6 +332,7 @@
 }
 
 .create-class-field-group input:focus,
+.create-class-field-group textarea:focus,
 .create-class-field-group select:focus {
 	outline: none;
 	border-color: #0f766e;

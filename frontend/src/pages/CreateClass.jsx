@@ -92,11 +92,15 @@ const CreateClass = () => {
 
 		const form = event.target;
 		const moduleName = form.querySelector("#moduleName").value;
+		const classPlace = form.querySelector("#classPlace").value;
+		const description = form.querySelector("#description").value;
 		const meetingLink = form.querySelector("#meetingLink").value;
 		const participants = form.querySelector("#participants").value;
 
 		const classData = {
 			moduleName,
+			classPlace,
+			description,
 			meetingLink,
 			classDate,
 			startTime,
@@ -130,9 +134,6 @@ const CreateClass = () => {
 					<NavLink to="/home" className={({ isActive }) => `create-class-nav-link ${isActive ? "active" : ""}`}>
 						Dashboard
 					</NavLink>
-					<NavLink to="/manage-classes" className={({ isActive }) => `create-class-nav-link ${isActive ? "active" : ""}`}>
-						Manage Class
-					</NavLink>
 				</div>
 			</nav>
 
@@ -162,6 +163,26 @@ const CreateClass = () => {
 							id="moduleName"
 							type="text"
 							placeholder="e.g. Database Systems"
+							required
+						/>
+					</div>
+
+					<div className="create-class-field-group">
+						<label htmlFor="classPlace">Class Place</label>
+						<input
+							id="classPlace"
+							type="text"
+							placeholder="e.g. Zoom / Teams / Physical Hall"
+							required
+						/>
+					</div>
+
+					<div className="create-class-field-group">
+						<label htmlFor="description">Description</label>
+						<textarea
+							id="description"
+							placeholder="Add a short description about this class"
+							rows={4}
 							required
 						/>
 					</div>

@@ -6,6 +6,7 @@ import Login from "../pages/Login";
 import SignUp from "../pages/SignUp";
 import Schedule from "../pages/Schedule";
 import StudentsRegistrations from "../pages/StudentsRegistrations";
+import Profile from "../pages/Profile";
 
 const AppRoutes = () => {
 	return (
@@ -18,6 +19,7 @@ const AppRoutes = () => {
 			<Route path="/manage-classes" element={<ManageClass />} />
 			<Route path="/schedule" element={<Schedule />} />
 			<Route path="/student-registrations" element={<StudentsRegistrations />} />
+			<Route path="/profile" element={<Profile />} />
 			<Route path="*" element={<Navigate to="/login" replace />} />
 		</Routes>
 	);

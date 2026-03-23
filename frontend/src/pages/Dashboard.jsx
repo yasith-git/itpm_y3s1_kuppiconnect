@@ -161,6 +161,11 @@ const Dashboard = () => {
 
 		if (item === "Student Registrations") {
 			navigate("/student-registrations");
+			return;
+		}
+
+		if (item === "Profile") {
+			navigate("/profile");
 		}
 	};
 
@@ -227,10 +232,6 @@ const Dashboard = () => {
 							<div className="conductor-home-stat-card">
 								<p>Total Classes</p>
 								<h3>{stats.totalClasses}</h3>
-							</div>
-							<div className="conductor-home-stat-card">
-								<p>Students / Class</p>
-								<h3>{stats.avgStudentsPerClass}</h3>
 							</div>
 							<div className="conductor-home-stat-card">
 								<p>Total Students</p>
