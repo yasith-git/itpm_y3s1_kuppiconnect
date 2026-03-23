@@ -1,0 +1,344 @@
+:root {
+	--student-primary: #0f766e;
+	--student-secondary: #0284c7;
+	--student-accent: #0891b2;
+	--student-bg: #eef8ff;
+	--student-text: #0f172a;
+	--student-muted: #475569;
+	--student-card: #ffffff;
+	--student-border: #bee6ff;
+}
+
+.student-registration-page {
+	position: relative;
+	min-height: 100vh;
+	padding: 28px clamp(14px, 3vw, 40px) 44px;
+	background:
+		radial-gradient(circle at 10% 8%, rgba(15, 118, 110, 0.22), transparent 28%),
+		radial-gradient(circle at 88% 12%, rgba(2, 132, 199, 0.22), transparent 32%),
+		linear-gradient(160deg, #f7fcff 0%, var(--student-bg) 50%, #ebf6ff 100%);
+	color: var(--student-text);
+	overflow: hidden;
+}
+
+.student-registration-page::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background-image: linear-gradient(rgba(15, 118, 110, 0.04) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(15, 118, 110, 0.04) 1px, transparent 1px);
+	background-size: 34px 34px;
+	mask-image: radial-gradient(circle at center, black 56%, transparent 100%);
+	pointer-events: none;
+	z-index: 0;
+}
+
+.student-registration-glow {
+	position: absolute;
+	width: 340px;
+	height: 340px;
+	border-radius: 999px;
+	filter: blur(50px);
+	opacity: 0.5;
+	pointer-events: none;
+	z-index: 0;
+}
+
+.student-registration-glow-one {
+	top: -130px;
+	left: -70px;
+	background: rgba(15, 118, 110, 0.54);
+}
+
+.student-registration-glow-two {
+	right: -80px;
+	top: 230px;
+	background: rgba(2, 132, 199, 0.5);
+}
+
+.student-registration-navbar,
+.student-registration-header,
+.student-registration-card {
+	position: relative;
+	z-index: 1;
+}
+
+.student-registration-navbar {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 16px;
+	padding: 12px 16px;
+	border-radius: 16px;
+	background: rgba(255, 255, 255, 0.8);
+	border: 1px solid var(--student-border);
+	backdrop-filter: blur(10px);
+	box-shadow: 0 12px 26px rgba(2, 132, 199, 0.12);
+}
+
+.student-registration-navbar-brand {
+	font-family: "Space Grotesk", "Outfit", sans-serif;
+	font-weight: 800;
+	font-size: 0.95rem;
+	letter-spacing: 0.03em;
+	color: #0f766e;
+}
+
+.student-registration-navbar-links {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+
+.student-registration-nav-link {
+	text-decoration: none;
+	font-weight: 700;
+	font-size: 0.92rem;
+	padding: 8px 13px;
+	border-radius: 10px;
+	color: var(--student-muted);
+	border: 1px solid transparent;
+	transition: all 0.24s ease;
+}
+
+.student-registration-nav-link:hover {
+	color: #075985;
+	background: #e9f8ff;
+	border-color: rgba(2, 132, 199, 0.26);
+}
+
+.student-registration-nav-link.active {
+	color: #ffffff;
+	background: linear-gradient(125deg, var(--student-primary), var(--student-secondary));
+	box-shadow: 0 9px 18px rgba(2, 132, 199, 0.24);
+}
+
+.student-registration-header {
+	margin-top: 22px;
+	margin-bottom: 18px;
+}
+
+.student-registration-kicker {
+	margin: 0;
+	font-size: 0.82rem;
+	font-weight: 700;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+	color: #0f766e;
+}
+
+.student-registration-header h1 {
+	margin: 8px 0 10px;
+	font-size: clamp(1.75rem, 2.8vw, 2.5rem);
+	line-height: 1.1;
+	color: #0f172a;
+}
+
+.student-registration-header p {
+	margin: 0;
+	max-width: 700px;
+	color: #334155;
+	line-height: 1.55;
+}
+
+.student-registration-insights {
+	position: relative;
+	z-index: 1;
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 12px;
+	margin-bottom: 16px;
+}
+
+.student-registration-insight-card {
+	padding: 14px;
+	border-radius: 14px;
+	border: 1px solid var(--student-border);
+	background: rgba(255, 255, 255, 0.84);
+	backdrop-filter: blur(8px);
+	box-shadow: 0 10px 22px rgba(15, 23, 42, 0.08);
+	position: relative;
+	overflow: hidden;
+}
+
+.student-registration-insight-card::after {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	height: 3px;
+	width: 100%;
+	background: linear-gradient(90deg, var(--student-primary), var(--student-secondary));
+}
+
+.student-registration-insight-card p {
+	margin: 0 0 8px;
+	font-size: 0.8rem;
+	text-transform: uppercase;
+	letter-spacing: 0.08em;
+	font-weight: 700;
+	color: #0f766e;
+}
+
+.student-registration-insight-card h3 {
+	margin: 0;
+	font-size: 1.6rem;
+	line-height: 1;
+	color: #0f172a;
+}
+
+.student-registration-insight-card.confirmed {
+	background: linear-gradient(145deg, rgba(236, 253, 245, 0.95), rgba(255, 255, 255, 0.92));
+}
+
+.student-registration-insight-card.pending {
+	background: linear-gradient(145deg, rgba(255, 247, 237, 0.95), rgba(255, 255, 255, 0.92));
+}
+
+.student-registration-insight-card.waitlisted {
+	background: linear-gradient(145deg, rgba(239, 246, 255, 0.95), rgba(255, 255, 255, 0.92));
+}
+
+.student-registration-card {
+	padding: 18px;
+	border-radius: 18px;
+	background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(255, 255, 255, 0.9));
+	border: 1px solid var(--student-border);
+	box-shadow: 0 18px 36px rgba(2, 132, 199, 0.13);
+}
+
+.student-registration-card-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 14px;
+	margin-bottom: 14px;
+}
+
+.student-registration-card-head h2 {
+	margin: 0;
+	font-size: 1.2rem;
+	color: #0f172a;
+}
+
+.student-registration-card-head span {
+	padding: 7px 12px;
+	border-radius: 999px;
+	font-size: 0.83rem;
+	font-weight: 700;
+	background: linear-gradient(135deg, #ecfeff, #dbeafe);
+	color: #0f766e;
+}
+
+.student-registration-table-wrap {
+	overflow-x: auto;
+	border-radius: 14px;
+	border: 1px solid #dceeff;
+}
+
+.student-registration-table {
+	width: 100%;
+	border-collapse: collapse;
+	min-width: 760px;
+	background: #ffffff;
+}
+
+.student-registration-table th,
+.student-registration-table td {
+	padding: 12px 13px;
+	text-align: left;
+	border-bottom: 1px solid #e7f2ff;
+	font-size: 0.92rem;
+}
+
+.student-registration-table th {
+	font-size: 0.8rem;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: #0f766e;
+	background: linear-gradient(180deg, #f8fdff, #f1f9ff);
+	position: sticky;
+	top: 0;
+	z-index: 1;
+}
+
+.student-registration-table tbody tr:hover {
+	background: #f4fbff;
+}
+
+.student-registration-name-cell {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font-weight: 600;
+}
+
+.student-registration-avatar {
+	width: 30px;
+	height: 30px;
+	border-radius: 50%;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 0.82rem;
+	font-weight: 800;
+	color: #0f766e;
+	background: linear-gradient(145deg, #cffafe, #dbeafe);
+	border: 1px solid rgba(2, 132, 199, 0.28);
+}
+
+.student-registration-status {
+	display: inline-flex;
+	padding: 5px 10px;
+	border-radius: 999px;
+	font-size: 0.78rem;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+}
+
+.student-registration-status.confirmed {
+	color: #047857;
+	background: #dcfce7;
+}
+
+.student-registration-status.pending {
+	color: #9a3412;
+	background: #ffedd5;
+}
+
+.student-registration-status.waitlisted {
+	color: #1d4ed8;
+	background: #dbeafe;
+}
+
+@media (max-width: 900px) {
+	.student-registration-page {
+		padding: 18px 12px 28px;
+	}
+
+	.student-registration-navbar {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.student-registration-card {
+		padding: 14px;
+	}
+
+	.student-registration-insights {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 560px) {
+	.student-registration-insights {
+		grid-template-columns: 1fr;
+	}
+
+	.student-registration-card-head {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
