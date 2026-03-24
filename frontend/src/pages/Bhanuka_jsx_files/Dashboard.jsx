@@ -28,12 +28,7 @@ const upcomingClasses = [
 		capacity: "22/30 seats",
 		platform: "Google Meet",
 	},
-	{
-		title: "React Frontend Essentials",
-		time: "Sunday, 7:15 PM",
-		capacity: "18/28 seats",
-		platform: "Zoom",
-	},
+	
 ];
 
 const functionMenu = [
