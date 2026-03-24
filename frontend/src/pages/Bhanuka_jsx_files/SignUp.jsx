@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import "../styles/class_creation_scheduling/SignUp.css";
+import "../../styles/Bhanuka_css_files/SignUp.css";
 
 const initialState = {
 	fullName: "",

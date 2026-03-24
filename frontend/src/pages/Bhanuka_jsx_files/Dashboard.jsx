@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
-import api from "../services/api";
-import "../styles/class_creation_scheduling/Dashboard.css";
+import api from "../../services/api";
+import "../../styles/Bhanuka_css_files/Dashboard.css";
 
 const upcomingClasses = [
 	{

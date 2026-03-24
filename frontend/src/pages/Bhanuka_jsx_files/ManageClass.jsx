@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { NavLink, useNavigate } from "react-router-dom";
-import "../styles/class_creation_scheduling/manageClass.css";
+import "../../styles/Bhanuka_css_files/manageClass.css";
 
 const initialClasses = [
 	{

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { NavLink } from "react-router-dom";
-import "../styles/class_creation_scheduling/CreateClass.css";
+import "../../styles/Bhanuka_css_files/CreateClass.css";
 
 const getTimeInMinutes = (timeLabel) => {
 	if (!timeLabel || !timeLabel.includes(":")) {

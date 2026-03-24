@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { jsPDF } from "jspdf";
 import autoTable from "jspdf-autotable";
 import { NavLink } from "react-router-dom";
-import "../styles/class_creation_scheduling/StudentRegistrations.css";
+import "../../styles/Bhanuka_css_files/StudentRegistrations.css";
 
 const registrations = [
 	{

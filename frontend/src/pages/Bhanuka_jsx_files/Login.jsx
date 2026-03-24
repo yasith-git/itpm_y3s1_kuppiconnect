@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { useNavigate } from "react-router-dom";
-import "../styles/class_creation_scheduling/login.css";
+import "../../styles/Bhanuka_css_files/login.css";
 
 const Login = () => {
   const navigate = useNavigate();

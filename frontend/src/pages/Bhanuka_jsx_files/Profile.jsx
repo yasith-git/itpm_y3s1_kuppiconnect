@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
-import "../styles/class_creation_scheduling/Profile.css";
+import "../../styles/Bhanuka_css_files/Profile.css";
+import conductorProfilePhoto from "../../assets/Images/IMG_7996.JPG.jpeg";
 
 const initialProfile = {
   fullName: "Kavindu Perera",
@@ -19,6 +20,7 @@ const initialProfile = {
     { label: "Average Rating", value: "4.9/5" },
   ],
   tagline: "Teach with clarity. Lead with confidence.",
+  photo: conductorProfilePhoto,
 };
 
 const Profile = () => {
@@ -83,8 +85,12 @@ const Profile = () => {
 
       <section className="conductor-profile-card">
         <div className="conductor-profile-hero">
-          <div className="conductor-profile-avatar" aria-hidden="true">
-            {profile.fullName.charAt(0)}
+          <div className="conductor-profile-avatar">
+            {profile.photo ? (
+              <img className="conductor-profile-avatar-image" src={profile.photo} alt={profile.fullName} />
+            ) : (
+              profile.fullName.charAt(0)
+            )}
           </div>
 
           <div className="conductor-profile-meta">
